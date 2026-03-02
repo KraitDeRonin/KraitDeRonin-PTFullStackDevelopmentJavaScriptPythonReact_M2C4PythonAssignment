@@ -4,8 +4,11 @@ my_list = ['Red', 'White', 'Blue', 'Black', 'White']
 my_tuple = ('IronMan', 'Spiderman','Capitan America')
 my_float = 4.2
 my_integer = 10
-my_decimal = 3.14
 my_dictionary = {0: 'Han', 1: 'Luke', 2: 'Leia'}
+
+from decimal import Decimal
+my_decimal = Decimal('3.14')
+print(f"My decimal: {my_decimal}")
 
 #Exercise 2: Round your float up.
 
@@ -45,7 +48,6 @@ print(f"List after sorting: {my_list}")
 
 #Exercise 9: Use reassignment to add an element to your tuple.
 
-list_from_tuple = list(my_tuple)
-list_from_tuple.append('Thor')
-my_tuple = tuple(list_from_tuple)
+my_tuple += ('Thor',)
+
 print(f"Tuple after adding element via reassignment: {my_tuple}")
